@@ -1,0 +1,92 @@
+{% extends 'miapp/base.html' %}
+{% load static %}
+
+{% block title %}Registro{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="auth-card">
+        <div class="auth-form">
+            <div class="logo">
+                <svg class="logo-img" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="45" fill="#667eea"/>
+                    <circle cx="35" cy="40" r="5" fill="white"/>
+                    <circle cx="65" cy="40" r="5" fill="white"/>
+                    <path d="M 30 60 Q 50 75 70 60" stroke="white" stroke-width="3" fill="none"/>
+                </svg>
+                <h2>Crear Cuenta</h2>
+                <p>¿Ya tienes cuenta? <a href="{% url 'login' %}">Inicia sesión</a></p>
+            </div>
+
+            <form method="post">
+                <div class="form-group">
+                    <label for="username">Nombre de Usuario</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="apellido" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="sexo">Sexo</label>
+                    <select id="sexo" name="sexo" style="width: 100%; padding: 12px 15px; border: 2px solid #e0e0e0; border-radius: 8px; font-size: 14px;">
+                        <option value="">Seleccione...</option>
+                        <option value="1">Masculino</option>
+                        <option value="2">Femenino</option>
+                        <option value="3">Otro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="carrera">Carrera</label>
+                    <select id="carrera" name="carrera" style="width: 100%; padding: 12px 15px; border: 2px solid #e0e0e0; border-radius: 8px; font-size: 14px;">
+                        <option value="">Seleccione...</option>
+                        <option value="1">Ingeniería de Sistemas</option>
+                        <option value="2">Ingeniería Industrial</option>
+                        <option value="3">Medicina</option>
+                        <option value="4">Derecho</option>
+                        <option value="5">Administración</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="password1">Contraseña</label>
+                    <input type="password" id="password1" name="password1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password2">Confirmar Contraseña</label>
+                    <input type="password" id="password2" name="password2" required>
+                </div>
+
+                <button type="submit" class="btn-primary">Registrarse</button>
+
+                <div class="footer-text">
+                    © 2026 Sistema de Estudiantes
+                </div>
+            </form>
+        </div>
+
+        <div class="info-section">
+            <div class="info-content">
+                <h3>Únete a Nosotros</h3>
+                <p>Regístrate en nuestro sistema para acceder a todas las funcionalidades académicas.</p>
+                <p>Gestiona tu perfil estudiantil de manera fácil y segura.</p>
+                <p>¡Comienza tu experiencia académica digital hoy!</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
